@@ -19,7 +19,7 @@ Input: Enhanced TRACE CSV (post-2012 layout). The data are not included.
 - rq5_trace_only.py: weekly variables, arms A/B/P, gradient boosting, evaluation
 - rq5_experiment.py: shared model and evaluation functions (imported; keep beside the above)
 - rank_test.py: exploratory test added after seeing results
-- optional/build_firm_inputs.py: WRDS merge for a Black-Cox extension. Never run on real data.
+- optional/build_firm_inputs.py: **WRDS merge for a Black-Cox extension. Never run on real data, you need WRDS account to extract data.**
   To use it, run from the top folder: python optional/build_firm_inputs.py out
   then: python rq5_experiment.py out out/firm_inputs.csv
 
