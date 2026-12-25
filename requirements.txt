@@ -1,0 +1,6 @@
+duckdb
+pandas
+numpy
+scipy
+scikit-learn
+# optional: anthropic (AI-agent arms), wrds (optional/ folder)
